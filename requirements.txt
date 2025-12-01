@@ -1,0 +1,11 @@
+torch
+torch-geometric
+networkx
+transformers
+gradio
+pandas
+tqdm
+pyyaml
+sentencepiece
+accelerate
+pydantic

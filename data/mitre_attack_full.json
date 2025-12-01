@@ -1,0 +1,1280 @@
+[
+  {
+    "id": "T1003",
+    "name": "Credential Dumping",
+    "tactic": "Credential Access",
+    "related": [
+      "T9068",
+      "T9088",
+      "T9105"
+    ]
+  },
+  {
+    "id": "T1059",
+    "name": "Command & Scripting Interpreter",
+    "tactic": "Execution",
+    "related": [
+      "T9098",
+      "T9119",
+      "T9059"
+    ]
+  },
+  {
+    "id": "T1021",
+    "name": "Remote Services",
+    "tactic": "Lateral Movement",
+    "related": [
+      "T9096",
+      "T9014",
+      "T9090"
+    ]
+  },
+  {
+    "id": "T1047",
+    "name": "Windows Management Instrumentation",
+    "tactic": "Execution",
+    "related": [
+      "T9092",
+      "T9012",
+      "T9100"
+    ]
+  },
+  {
+    "id": "T1071",
+    "name": "Application Layer Protocol",
+    "tactic": "Command and Control",
+    "related": [
+      "T9097",
+      "T9042",
+      "T9001"
+    ]
+  },
+  {
+    "id": "T1105",
+    "name": "Ingress Tool Transfer",
+    "tactic": "Command and Control",
+    "related": [
+      "T9099",
+      "T9092",
+      "T9098"
+    ]
+  },
+  {
+    "id": "T1082",
+    "name": "System Information Discovery",
+    "tactic": "Discovery",
+    "related": [
+      "T9091",
+      "T9034",
+      "T9061"
+    ]
+  },
+  {
+    "id": "T1087",
+    "name": "Account Discovery",
+    "tactic": "Discovery",
+    "related": [
+      "T9024",
+      "T9100",
+      "T9075"
+    ]
+  },
+  {
+    "id": "T9000",
+    "name": "Synthetic Technique 0 (Execution)",
+    "tactic": "Execution",
+    "related": [
+      "T1021",
+      "T9047",
+      "T9002"
+    ]
+  },
+  {
+    "id": "T9001",
+    "name": "Synthetic Technique 1 (Defense Evasion)",
+    "tactic": "Defense Evasion",
+    "related": [
+      "T1021",
+      "T9023",
+      "T9082"
+    ]
+  },
+  {
+    "id": "T9002",
+    "name": "Synthetic Technique 2 (Command and Control)",
+    "tactic": "Command and Control",
+    "related": [
+      "T9046",
+      "T1071",
+      "T9032"
+    ]
+  },
+  {
+    "id": "T9003",
+    "name": "Synthetic Technique 3 (Discovery)",
+    "tactic": "Discovery",
+    "related": [
+      "T9111",
+      "T1071",
+      "T9085"
+    ]
+  },
+  {
+    "id": "T9004",
+    "name": "Synthetic Technique 4 (Credential Access)",
+    "tactic": "Credential Access",
+    "related": [
+      "T9013",
+      "T9047",
+      "T9104"
+    ]
+  },
+  {
+    "id": "T9005",
+    "name": "Synthetic Technique 5 (Persistence)",
+    "tactic": "Persistence",
+    "related": [
+      "T9082",
+      "T9105",
+      "T9017"
+    ]
+  },
+  {
+    "id": "T9006",
+    "name": "Synthetic Technique 6 (Credential Access)",
+    "tactic": "Credential Access",
+    "related": [
+      "T9104",
+      "T9085",
+      "T1082"
+    ]
+  },
+  {
+    "id": "T9007",
+    "name": "Synthetic Technique 7 (Discovery)",
+    "tactic": "Discovery",
+    "related": [
+      "T9013",
+      "T9023",
+      "T9106"
+    ]
+  },
+  {
+    "id": "T9008",
+    "name": "Synthetic Technique 8 (Collection)",
+    "tactic": "Collection",
+    "related": [
+      "T9043",
+      "T9028",
+      "T9058"
+    ]
+  },
+  {
+    "id": "T9009",
+    "name": "Synthetic Technique 9 (Privilege Escalation)",
+    "tactic": "Privilege Escalation",
+    "related": [
+      "T9093",
+      "T9061",
+      "T9083"
+    ]
+  },
+  {
+    "id": "T9010",
+    "name": "Synthetic Technique 10 (Privilege Escalation)",
+    "tactic": "Privilege Escalation",
+    "related": [
+      "T9065",
+      "T9044",
+      "T9017"
+    ]
+  },
+  {
+    "id": "T9011",
+    "name": "Synthetic Technique 11 (Execution)",
+    "tactic": "Execution",
+    "related": [
+      "T9089",
+      "T9006",
+      "T9059"
+    ]
+  },
+  {
+    "id": "T9012",
+    "name": "Synthetic Technique 12 (Collection)",
+    "tactic": "Collection",
+    "related": [
+      "T9046",
+      "T9017",
+      "T9070"
+    ]
+  },
+  {
+    "id": "T9013",
+    "name": "Synthetic Technique 13 (Persistence)",
+    "tactic": "Persistence",
+    "related": [
+      "T9007",
+      "T9119",
+      "T9080"
+    ]
+  },
+  {
+    "id": "T9014",
+    "name": "Synthetic Technique 14 (Collection)",
+    "tactic": "Collection",
+    "related": [
+      "T9078",
+      "T9016",
+      "T9053"
+    ]
+  },
+  {
+    "id": "T9015",
+    "name": "Synthetic Technique 15 (Discovery)",
+    "tactic": "Discovery",
+    "related": [
+      "T9025",
+      "T9027",
+      "T9046"
+    ]
+  },
+  {
+    "id": "T9016",
+    "name": "Synthetic Technique 16 (Privilege Escalation)",
+    "tactic": "Privilege Escalation",
+    "related": [
+      "T9038",
+      "T9059",
+      "T9005"
+    ]
+  },
+  {
+    "id": "T9017",
+    "name": "Synthetic Technique 17 (Defense Evasion)",
+    "tactic": "Defense Evasion",
+    "related": [
+      "T9054",
+      "T9064",
+      "T9071"
+    ]
+  },
+  {
+    "id": "T9018",
+    "name": "Synthetic Technique 18 (Initial Access)",
+    "tactic": "Initial Access",
+    "related": [
+      "T1003",
+      "T9067",
+      "T9062"
+    ]
+  },
+  {
+    "id": "T9019",
+    "name": "Synthetic Technique 19 (Privilege Escalation)",
+    "tactic": "Privilege Escalation",
+    "related": [
+      "T9008",
+      "T9077",
+      "T9017"
+    ]
+  },
+  {
+    "id": "T9020",
+    "name": "Synthetic Technique 20 (Privilege Escalation)",
+    "tactic": "Privilege Escalation",
+    "related": [
+      "T9066",
+      "T9060",
+      "T9024"
+    ]
+  },
+  {
+    "id": "T9021",
+    "name": "Synthetic Technique 21 (Defense Evasion)",
+    "tactic": "Defense Evasion",
+    "related": [
+      "T9017",
+      "T9054",
+      "T9085"
+    ]
+  },
+  {
+    "id": "T9022",
+    "name": "Synthetic Technique 22 (Execution)",
+    "tactic": "Execution",
+    "related": [
+      "T9024",
+      "T9008",
+      "T9098"
+    ]
+  },
+  {
+    "id": "T9023",
+    "name": "Synthetic Technique 23 (Discovery)",
+    "tactic": "Discovery",
+    "related": [
+      "T9099",
+      "T9040",
+      "T9000"
+    ]
+  },
+  {
+    "id": "T9024",
+    "name": "Synthetic Technique 24 (Collection)",
+    "tactic": "Collection",
+    "related": [
+      "T9067",
+      "T9106",
+      "T9066"
+    ]
+  },
+  {
+    "id": "T9025",
+    "name": "Synthetic Technique 25 (Command and Control)",
+    "tactic": "Command and Control",
+    "related": [
+      "T9071",
+      "T9047",
+      "T9046"
+    ]
+  },
+  {
+    "id": "T9026",
+    "name": "Synthetic Technique 26 (Execution)",
+    "tactic": "Execution",
+    "related": [
+      "T9030",
+      "T9072",
+      "T9095"
+    ]
+  },
+  {
+    "id": "T9027",
+    "name": "Synthetic Technique 27 (Command and Control)",
+    "tactic": "Command and Control",
+    "related": [
+      "T9082",
+      "T9106",
+      "T9079"
+    ]
+  },
+  {
+    "id": "T9028",
+    "name": "Synthetic Technique 28 (Execution)",
+    "tactic": "Execution",
+    "related": [
+      "T9091",
+      "T1105",
+      "T9108"
+    ]
+  },
+  {
+    "id": "T9029",
+    "name": "Synthetic Technique 29 (Command and Control)",
+    "tactic": "Command and Control",
+    "related": [
+      "T1059",
+      "T9059",
+      "T9073"
+    ]
+  },
+  {
+    "id": "T9030",
+    "name": "Synthetic Technique 30 (Collection)",
+    "tactic": "Collection",
+    "related": [
+      "T9000",
+      "T9114",
+      "T9025"
+    ]
+  },
+  {
+    "id": "T9031",
+    "name": "Synthetic Technique 31 (Persistence)",
+    "tactic": "Persistence",
+    "related": [
+      "T9058",
+      "T9016",
+      "T9076"
+    ]
+  },
+  {
+    "id": "T9032",
+    "name": "Synthetic Technique 32 (Initial Access)",
+    "tactic": "Initial Access",
+    "related": [
+      "T9001",
+      "T9069",
+      "T9008"
+    ]
+  },
+  {
+    "id": "T9033",
+    "name": "Synthetic Technique 33 (Discovery)",
+    "tactic": "Discovery",
+    "related": [
+      "T9031",
+      "T9111",
+      "T9067"
+    ]
+  },
+  {
+    "id": "T9034",
+    "name": "Synthetic Technique 34 (Credential Access)",
+    "tactic": "Credential Access",
+    "related": [
+      "T1071",
+      "T9113",
+      "T9093"
+    ]
+  },
+  {
+    "id": "T9035",
+    "name": "Synthetic Technique 35 (Command and Control)",
+    "tactic": "Command and Control",
+    "related": [
+      "T9081",
+      "T9111",
+      "T9031"
+    ]
+  },
+  {
+    "id": "T9036",
+    "name": "Synthetic Technique 36 (Privilege Escalation)",
+    "tactic": "Privilege Escalation",
+    "related": [
+      "T9064",
+      "T9057",
+      "T9088"
+    ]
+  },
+  {
+    "id": "T9037",
+    "name": "Synthetic Technique 37 (Exfiltration)",
+    "tactic": "Exfiltration",
+    "related": [
+      "T9071",
+      "T9053",
+      "T9034"
+    ]
+  },
+  {
+    "id": "T9038",
+    "name": "Synthetic Technique 38 (Execution)",
+    "tactic": "Execution",
+    "related": [
+      "T9022",
+      "T9059",
+      "T9031"
+    ]
+  },
+  {
+    "id": "T9039",
+    "name": "Synthetic Technique 39 (Lateral Movement)",
+    "tactic": "Lateral Movement",
+    "related": [
+      "T9116",
+      "T9118",
+      "T9012"
+    ]
+  },
+  {
+    "id": "T9040",
+    "name": "Synthetic Technique 40 (Defense Evasion)",
+    "tactic": "Defense Evasion",
+    "related": [
+      "T1071",
+      "T9116",
+      "T9060"
+    ]
+  },
+  {
+    "id": "T9041",
+    "name": "Synthetic Technique 41 (Lateral Movement)",
+    "tactic": "Lateral Movement",
+    "related": [
+      "T9020",
+      "T9039",
+      "T9043"
+    ]
+  },
+  {
+    "id": "T9042",
+    "name": "Synthetic Technique 42 (Command and Control)",
+    "tactic": "Command and Control",
+    "related": [
+      "T9058",
+      "T9097",
+      "T9094"
+    ]
+  },
+  {
+    "id": "T9043",
+    "name": "Synthetic Technique 43 (Defense Evasion)",
+    "tactic": "Defense Evasion",
+    "related": [
+      "T9040",
+      "T9094",
+      "T9066"
+    ]
+  },
+  {
+    "id": "T9044",
+    "name": "Synthetic Technique 44 (Privilege Escalation)",
+    "tactic": "Privilege Escalation",
+    "related": [
+      "T9088",
+      "T1087",
+      "T9065"
+    ]
+  },
+  {
+    "id": "T9045",
+    "name": "Synthetic Technique 45 (Lateral Movement)",
+    "tactic": "Lateral Movement",
+    "related": [
+      "T9078",
+      "T9030",
+      "T9083"
+    ]
+  },
+  {
+    "id": "T9046",
+    "name": "Synthetic Technique 46 (Credential Access)",
+    "tactic": "Credential Access",
+    "related": [
+      "T9001",
+      "T9060",
+      "T9072"
+    ]
+  },
+  {
+    "id": "T9047",
+    "name": "Synthetic Technique 47 (Execution)",
+    "tactic": "Execution",
+    "related": [
+      "T1105",
+      "T9042",
+      "T9072"
+    ]
+  },
+  {
+    "id": "T9048",
+    "name": "Synthetic Technique 48 (Credential Access)",
+    "tactic": "Credential Access",
+    "related": [
+      "T9022",
+      "T1059",
+      "T9039"
+    ]
+  },
+  {
+    "id": "T9049",
+    "name": "Synthetic Technique 49 (Collection)",
+    "tactic": "Collection",
+    "related": [
+      "T9037",
+      "T9118",
+      "T9119"
+    ]
+  },
+  {
+    "id": "T9050",
+    "name": "Synthetic Technique 50 (Command and Control)",
+    "tactic": "Command and Control",
+    "related": [
+      "T9031",
+      "T9018",
+      "T9087"
+    ]
+  },
+  {
+    "id": "T9051",
+    "name": "Synthetic Technique 51 (Persistence)",
+    "tactic": "Persistence",
+    "related": [
+      "T9095",
+      "T9016",
+      "T9079"
+    ]
+  },
+  {
+    "id": "T9052",
+    "name": "Synthetic Technique 52 (Discovery)",
+    "tactic": "Discovery",
+    "related": [
+      "T9041",
+      "T9118",
+      "T9006"
+    ]
+  },
+  {
+    "id": "T9053",
+    "name": "Synthetic Technique 53 (Privilege Escalation)",
+    "tactic": "Privilege Escalation",
+    "related": [
+      "T9042",
+      "T9040",
+      "T9058"
+    ]
+  },
+  {
+    "id": "T9054",
+    "name": "Synthetic Technique 54 (Privilege Escalation)",
+    "tactic": "Privilege Escalation",
+    "related": [
+      "T9031",
+      "T9107",
+      "T9072"
+    ]
+  },
+  {
+    "id": "T9055",
+    "name": "Synthetic Technique 55 (Execution)",
+    "tactic": "Execution",
+    "related": [
+      "T9031",
+      "T9013",
+      "T9011"
+    ]
+  },
+  {
+    "id": "T9056",
+    "name": "Synthetic Technique 56 (Collection)",
+    "tactic": "Collection",
+    "related": [
+      "T9029",
+      "T9105",
+      "T9024"
+    ]
+  },
+  {
+    "id": "T9057",
+    "name": "Synthetic Technique 57 (Discovery)",
+    "tactic": "Discovery",
+    "related": [
+      "T9047",
+      "T9076",
+      "T9116"
+    ]
+  },
+  {
+    "id": "T9058",
+    "name": "Synthetic Technique 58 (Persistence)",
+    "tactic": "Persistence",
+    "related": [
+      "T9034",
+      "T9106",
+      "T9004"
+    ]
+  },
+  {
+    "id": "T9059",
+    "name": "Synthetic Technique 59 (Initial Access)",
+    "tactic": "Initial Access",
+    "related": [
+      "T9079",
+      "T9021",
+      "T9090"
+    ]
+  },
+  {
+    "id": "T9060",
+    "name": "Synthetic Technique 60 (Initial Access)",
+    "tactic": "Initial Access",
+    "related": [
+      "T9115",
+      "T9049",
+      "T9024"
+    ]
+  },
+  {
+    "id": "T9061",
+    "name": "Synthetic Technique 61 (Collection)",
+    "tactic": "Collection",
+    "related": [
+      "T9094",
+      "T9036",
+      "T9035"
+    ]
+  },
+  {
+    "id": "T9062",
+    "name": "Synthetic Technique 62 (Execution)",
+    "tactic": "Execution",
+    "related": [
+      "T9043",
+      "T9119",
+      "T9056"
+    ]
+  },
+  {
+    "id": "T9063",
+    "name": "Synthetic Technique 63 (Discovery)",
+    "tactic": "Discovery",
+    "related": [
+      "T9013",
+      "T9044",
+      "T9105"
+    ]
+  },
+  {
+    "id": "T9064",
+    "name": "Synthetic Technique 64 (Persistence)",
+    "tactic": "Persistence",
+    "related": [
+      "T9107",
+      "T9048",
+      "T9003"
+    ]
+  },
+  {
+    "id": "T9065",
+    "name": "Synthetic Technique 65 (Lateral Movement)",
+    "tactic": "Lateral Movement",
+    "related": [
+      "T9111",
+      "T9083",
+      "T9080"
+    ]
+  },
+  {
+    "id": "T9066",
+    "name": "Synthetic Technique 66 (Credential Access)",
+    "tactic": "Credential Access",
+    "related": [
+      "T1087",
+      "T9027",
+      "T9022"
+    ]
+  },
+  {
+    "id": "T9067",
+    "name": "Synthetic Technique 67 (Lateral Movement)",
+    "tactic": "Lateral Movement",
+    "related": [
+      "T9004",
+      "T9044",
+      "T9113"
+    ]
+  },
+  {
+    "id": "T9068",
+    "name": "Synthetic Technique 68 (Initial Access)",
+    "tactic": "Initial Access",
+    "related": [
+      "T9050",
+      "T9011",
+      "T9085"
+    ]
+  },
+  {
+    "id": "T9069",
+    "name": "Synthetic Technique 69 (Collection)",
+    "tactic": "Collection",
+    "related": [
+      "T1003",
+      "T9117",
+      "T9033"
+    ]
+  },
+  {
+    "id": "T9070",
+    "name": "Synthetic Technique 70 (Credential Access)",
+    "tactic": "Credential Access",
+    "related": [
+      "T9050",
+      "T9092",
+      "T9020"
+    ]
+  },
+  {
+    "id": "T9071",
+    "name": "Synthetic Technique 71 (Discovery)",
+    "tactic": "Discovery",
+    "related": [
+      "T1047",
+      "T9044",
+      "T9083"
+    ]
+  },
+  {
+    "id": "T9072",
+    "name": "Synthetic Technique 72 (Exfiltration)",
+    "tactic": "Exfiltration",
+    "related": [
+      "T9069",
+      "T1087",
+      "T9070"
+    ]
+  },
+  {
+    "id": "T9073",
+    "name": "Synthetic Technique 73 (Collection)",
+    "tactic": "Collection",
+    "related": [
+      "T9069",
+      "T9061",
+      "T9106"
+    ]
+  },
+  {
+    "id": "T9074",
+    "name": "Synthetic Technique 74 (Initial Access)",
+    "tactic": "Initial Access",
+    "related": [
+      "T9071",
+      "T9033",
+      "T9102"
+    ]
+  },
+  {
+    "id": "T9075",
+    "name": "Synthetic Technique 75 (Command and Control)",
+    "tactic": "Command and Control",
+    "related": [
+      "T9002",
+      "T9036",
+      "T9010"
+    ]
+  },
+  {
+    "id": "T9076",
+    "name": "Synthetic Technique 76 (Execution)",
+    "tactic": "Execution",
+    "related": [
+      "T9078",
+      "T9084",
+      "T9090"
+    ]
+  },
+  {
+    "id": "T9077",
+    "name": "Synthetic Technique 77 (Exfiltration)",
+    "tactic": "Exfiltration",
+    "related": [
+      "T9020",
+      "T9016",
+      "T9009"
+    ]
+  },
+  {
+    "id": "T9078",
+    "name": "Synthetic Technique 78 (Initial Access)",
+    "tactic": "Initial Access",
+    "related": [
+      "T9061",
+      "T9106",
+      "T9075"
+    ]
+  },
+  {
+    "id": "T9079",
+    "name": "Synthetic Technique 79 (Impact)",
+    "tactic": "Impact",
+    "related": [
+      "T9108",
+      "T9117",
+      "T9062"
+    ]
+  },
+  {
+    "id": "T9080",
+    "name": "Synthetic Technique 80 (Defense Evasion)",
+    "tactic": "Defense Evasion",
+    "related": [
+      "T9037",
+      "T9025",
+      "T9000"
+    ]
+  },
+  {
+    "id": "T9081",
+    "name": "Synthetic Technique 81 (Lateral Movement)",
+    "tactic": "Lateral Movement",
+    "related": [
+      "T9050",
+      "T9002",
+      "T9018"
+    ]
+  },
+  {
+    "id": "T9082",
+    "name": "Synthetic Technique 82 (Discovery)",
+    "tactic": "Discovery",
+    "related": [
+      "T1082",
+      "T9058",
+      "T9114"
+    ]
+  },
+  {
+    "id": "T9083",
+    "name": "Synthetic Technique 83 (Collection)",
+    "tactic": "Collection",
+    "related": [
+      "T9071",
+      "T9102",
+      "T9038"
+    ]
+  },
+  {
+    "id": "T9084",
+    "name": "Synthetic Technique 84 (Execution)",
+    "tactic": "Execution",
+    "related": [
+      "T9066",
+      "T9032",
+      "T9037"
+    ]
+  },
+  {
+    "id": "T9085",
+    "name": "Synthetic Technique 85 (Command and Control)",
+    "tactic": "Command and Control",
+    "related": [
+      "T9015",
+      "T1105",
+      "T9033"
+    ]
+  },
+  {
+    "id": "T9086",
+    "name": "Synthetic Technique 86 (Impact)",
+    "tactic": "Impact",
+    "related": [
+      "T9072",
+      "T9102",
+      "T9040"
+    ]
+  },
+  {
+    "id": "T9087",
+    "name": "Synthetic Technique 87 (Execution)",
+    "tactic": "Execution",
+    "related": [
+      "T9000",
+      "T9020",
+      "T9037"
+    ]
+  },
+  {
+    "id": "T9088",
+    "name": "Synthetic Technique 88 (Discovery)",
+    "tactic": "Discovery",
+    "related": [
+      "T9076",
+      "T9024",
+      "T9114"
+    ]
+  },
+  {
+    "id": "T9089",
+    "name": "Synthetic Technique 89 (Discovery)",
+    "tactic": "Discovery",
+    "related": [
+      "T9019",
+      "T9030",
+      "T9079"
+    ]
+  },
+  {
+    "id": "T9090",
+    "name": "Synthetic Technique 90 (Execution)",
+    "tactic": "Execution",
+    "related": [
+      "T9023",
+      "T9093",
+      "T9071"
+    ]
+  },
+  {
+    "id": "T9091",
+    "name": "Synthetic Technique 91 (Defense Evasion)",
+    "tactic": "Defense Evasion",
+    "related": [
+      "T9034",
+      "T9111",
+      "T9013"
+    ]
+  },
+  {
+    "id": "T9092",
+    "name": "Synthetic Technique 92 (Execution)",
+    "tactic": "Execution",
+    "related": [
+      "T9033",
+      "T9074",
+      "T9089"
+    ]
+  },
+  {
+    "id": "T9093",
+    "name": "Synthetic Technique 93 (Collection)",
+    "tactic": "Collection",
+    "related": [
+      "T9027",
+      "T9112",
+      "T9025"
+    ]
+  },
+  {
+    "id": "T9094",
+    "name": "Synthetic Technique 94 (Lateral Movement)",
+    "tactic": "Lateral Movement",
+    "related": [
+      "T9000",
+      "T9045",
+      "T9026"
+    ]
+  },
+  {
+    "id": "T9095",
+    "name": "Synthetic Technique 95 (Command and Control)",
+    "tactic": "Command and Control",
+    "related": [
+      "T9078",
+      "T9103",
+      "T9060"
+    ]
+  },
+  {
+    "id": "T9096",
+    "name": "Synthetic Technique 96 (Credential Access)",
+    "tactic": "Credential Access",
+    "related": [
+      "T9053",
+      "T9107",
+      "T9056"
+    ]
+  },
+  {
+    "id": "T9097",
+    "name": "Synthetic Technique 97 (Execution)",
+    "tactic": "Execution",
+    "related": [
+      "T9053",
+      "T9117",
+      "T9080"
+    ]
+  },
+  {
+    "id": "T9098",
+    "name": "Synthetic Technique 98 (Defense Evasion)",
+    "tactic": "Defense Evasion",
+    "related": [
+      "T9081",
+      "T9061",
+      "T1021"
+    ]
+  },
+  {
+    "id": "T9099",
+    "name": "Synthetic Technique 99 (Discovery)",
+    "tactic": "Discovery",
+    "related": [
+      "T9086",
+      "T9029",
+      "T9081"
+    ]
+  },
+  {
+    "id": "T9100",
+    "name": "Synthetic Technique 100 (Lateral Movement)",
+    "tactic": "Lateral Movement",
+    "related": [
+      "T1087",
+      "T9096"
+    ]
+  },
+  {
+    "id": "T9101",
+    "name": "Synthetic Technique 101 (Impact)",
+    "tactic": "Impact",
+    "related": [
+      "T9084",
+      "T9075",
+      "T9048"
+    ]
+  },
+  {
+    "id": "T9102",
+    "name": "Synthetic Technique 102 (Discovery)",
+    "tactic": "Discovery",
+    "related": [
+      "T9007",
+      "T9025",
+      "T9012"
+    ]
+  },
+  {
+    "id": "T9103",
+    "name": "Synthetic Technique 103 (Command and Control)",
+    "tactic": "Command and Control",
+    "related": [
+      "T9080",
+      "T9047",
+      "T9091"
+    ]
+  },
+  {
+    "id": "T9104",
+    "name": "Synthetic Technique 104 (Defense Evasion)",
+    "tactic": "Defense Evasion",
+    "related": [
+      "T9059",
+      "T9065",
+      "T9064"
+    ]
+  },
+  {
+    "id": "T9105",
+    "name": "Synthetic Technique 105 (Defense Evasion)",
+    "tactic": "Defense Evasion",
+    "related": [
+      "T9115",
+      "T9079",
+      "T9064"
+    ]
+  },
+  {
+    "id": "T9106",
+    "name": "Synthetic Technique 106 (Lateral Movement)",
+    "tactic": "Lateral Movement",
+    "related": [
+      "T9100",
+      "T9013",
+      "T9051"
+    ]
+  },
+  {
+    "id": "T9107",
+    "name": "Synthetic Technique 107 (Credential Access)",
+    "tactic": "Credential Access",
+    "related": [
+      "T9036",
+      "T1059",
+      "T9044"
+    ]
+  },
+  {
+    "id": "T9108",
+    "name": "Synthetic Technique 108 (Credential Access)",
+    "tactic": "Credential Access",
+    "related": [
+      "T9076",
+      "T9062",
+      "T9053"
+    ]
+  },
+  {
+    "id": "T9109",
+    "name": "Synthetic Technique 109 (Collection)",
+    "tactic": "Collection",
+    "related": [
+      "T9075",
+      "T9019",
+      "T9017"
+    ]
+  },
+  {
+    "id": "T9110",
+    "name": "Synthetic Technique 110 (Initial Access)",
+    "tactic": "Initial Access",
+    "related": [
+      "T9095",
+      "T9058",
+      "T9055"
+    ]
+  },
+  {
+    "id": "T9111",
+    "name": "Synthetic Technique 111 (Execution)",
+    "tactic": "Execution",
+    "related": [
+      "T9080",
+      "T1071",
+      "T9074"
+    ]
+  },
+  {
+    "id": "T9112",
+    "name": "Synthetic Technique 112 (Defense Evasion)",
+    "tactic": "Defense Evasion",
+    "related": [
+      "T9023",
+      "T9030",
+      "T9049"
+    ]
+  },
+  {
+    "id": "T9113",
+    "name": "Synthetic Technique 113 (Defense Evasion)",
+    "tactic": "Defense Evasion",
+    "related": [
+      "T9067",
+      "T9082",
+      "T9059"
+    ]
+  },
+  {
+    "id": "T9114",
+    "name": "Synthetic Technique 114 (Exfiltration)",
+    "tactic": "Exfiltration",
+    "related": [
+      "T9011",
+      "T9043",
+      "T9041"
+    ]
+  },
+  {
+    "id": "T9115",
+    "name": "Synthetic Technique 115 (Command and Control)",
+    "tactic": "Command and Control",
+    "related": [
+      "T9029",
+      "T9119",
+      "T9101"
+    ]
+  },
+  {
+    "id": "T9116",
+    "name": "Synthetic Technique 116 (Persistence)",
+    "tactic": "Persistence",
+    "related": [
+      "T9094",
+      "T9092",
+      "T9082"
+    ]
+  },
+  {
+    "id": "T9117",
+    "name": "Synthetic Technique 117 (Discovery)",
+    "tactic": "Discovery",
+    "related": [
+      "T9069",
+      "T9019"
+    ]
+  },
+  {
+    "id": "T9118",
+    "name": "Synthetic Technique 118 (Defense Evasion)",
+    "tactic": "Defense Evasion",
+    "related": [
+      "T9031",
+      "T9027",
+      "T9040"
+    ]
+  },
+  {
+    "id": "T9119",
+    "name": "Synthetic Technique 119 (Exfiltration)",
+    "tactic": "Exfiltration",
+    "related": [
+      "T9025",
+      "T9019",
+      "T9085"
+    ]
+  }
+]
