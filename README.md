@@ -1,7 +1,6 @@
 # ThreatGraph-LLM
 
 Log Analysis & Threat Scoring Using GNNs and LLMs
-
 ThreatGraph-LLM is a lightweight system that processes raw security logs, builds an attack graph, computes risk scores using a Graph Neural Network (GNN), and generates a clear threat summary using a Large Language Model (LLM).
 
 ---
